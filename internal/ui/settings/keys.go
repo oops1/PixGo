@@ -3,7 +3,7 @@ package settings
 import (
 	"image"
 
-	"github.com/oops1/headless-gui/v3/widget"
+	"github.com/oops1/headless-gui/v4/widget"
 )
 
 func (p *Page) groupLeader(g int) int {

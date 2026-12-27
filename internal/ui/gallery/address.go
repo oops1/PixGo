@@ -3,7 +3,7 @@ package gallery
 import (
 	"image"
 
-	"github.com/oops1/headless-gui/v3/widget"
+	"github.com/oops1/headless-gui/v4/widget"
 
 	model "github.com/oops1/PixGo/internal/gallery"
 	"github.com/oops1/PixGo/internal/ui/gfx"

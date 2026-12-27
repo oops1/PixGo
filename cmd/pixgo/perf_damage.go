@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/oops1/headless-gui/v3/engine"
+	"github.com/oops1/headless-gui/v4/engine"
 
 	"github.com/oops1/PixGo/internal/app"
 )

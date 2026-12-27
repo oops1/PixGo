@@ -5,7 +5,7 @@ import (
 	"image/color"
 	"math"
 
-	"github.com/oops1/headless-gui/v3/widget"
+	"github.com/oops1/headless-gui/v4/widget"
 )
 
 type Distance func(x, y float64) float64

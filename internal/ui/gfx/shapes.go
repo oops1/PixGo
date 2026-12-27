@@ -5,7 +5,7 @@ import (
 	"math"
 	"sync"
 
-	"github.com/oops1/headless-gui/v3/widget"
+	"github.com/oops1/headless-gui/v4/widget"
 )
 
 type Shape func(x, y float64) bool

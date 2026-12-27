@@ -11,7 +11,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/oops1/headless-gui/v3/printing"
+	"github.com/oops1/headless-gui/v4/printing"
 
 	"github.com/oops1/PixGo/internal/codec"
 	"github.com/oops1/PixGo/internal/i18n"

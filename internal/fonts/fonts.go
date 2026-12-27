@@ -5,7 +5,7 @@ import (
 	"io/fs"
 	"sync"
 
-	enginefonts "github.com/oops1/headless-gui/v3/assets/fonts"
+	enginefonts "github.com/oops1/headless-gui/v4/assets/fonts"
 	"golang.org/x/image/font"
 	"golang.org/x/image/font/opentype"
 	"golang.org/x/image/math/fixed"

@@ -9,7 +9,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/oops1/headless-gui/v3/window"
+	"github.com/oops1/headless-gui/v4/window"
 )
 
 const (

@@ -1,6 +1,6 @@
 package app
 
-import "github.com/oops1/headless-gui/v3/widget"
+import "github.com/oops1/headless-gui/v4/widget"
 
 var engineStringKeys = []string{
 	"dlg.ok",

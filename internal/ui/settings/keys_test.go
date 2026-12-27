@@ -4,7 +4,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/oops1/headless-gui/v3/widget"
+	"github.com/oops1/headless-gui/v4/widget"
 
 	data "github.com/oops1/PixGo/internal/settings"
 )

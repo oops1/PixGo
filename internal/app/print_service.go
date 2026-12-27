@@ -1,7 +1,7 @@
 package app
 
 import (
-	"github.com/oops1/headless-gui/v3/printing"
+	"github.com/oops1/headless-gui/v4/printing"
 )
 
 type printService interface {

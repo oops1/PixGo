@@ -13,8 +13,8 @@ import (
 	"os"
 
 	_ "github.com/gen2brain/vpx/webp"
-	"github.com/oops1/headless-gui/v3/engine"
-	"github.com/oops1/headless-gui/v3/widget"
+	"github.com/oops1/headless-gui/v4/engine"
+	"github.com/oops1/headless-gui/v4/widget"
 	xdraw "golang.org/x/image/draw"
 
 	"github.com/oops1/PixGo/internal/fonts"

@@ -1,6 +1,6 @@
 package window
 
-import "github.com/oops1/headless-gui/v3/widget"
+import "github.com/oops1/headless-gui/v4/widget"
 
 type editHost interface{ Editing() bool }
 

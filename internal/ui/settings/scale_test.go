@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/oops1/headless-gui/v3/widget"
+	"github.com/oops1/headless-gui/v4/widget"
 
 	"github.com/oops1/PixGo/internal/fonts"
 	"github.com/oops1/PixGo/internal/i18n"

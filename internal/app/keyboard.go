@@ -1,7 +1,7 @@
 package app
 
 import (
-	"github.com/oops1/headless-gui/v3/widget"
+	"github.com/oops1/headless-gui/v4/widget"
 
 	"github.com/oops1/PixGo/internal/commands"
 	"github.com/oops1/PixGo/internal/ui/window"

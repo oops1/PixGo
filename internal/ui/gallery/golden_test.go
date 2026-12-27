@@ -196,7 +196,7 @@ func TestMockupRegions(t *testing.T) {
 		img *image.RGBA
 	}{
 		{areaCheck{"header", image.Rect(2, 1, 488, 43), nil, 5.5}, got},
-		{areaCheck{"sidebar", image.Rect(2, 43, 152, g.statusY), nil, 7.5}, got},
+		{areaCheck{"sidebar", image.Rect(2, 43, 152, g.statusY), nil, 7.6}, got}, // 7.55 with the stems on whole pixels (headless-gui v4.4)
 		{areaCheck{"page", image.Rect(152, 43, 588, g.statusY), photoMask(), 7.5}, got},
 		{areaCheck{"status", image.Rect(300, mockStatusY, 448, 429), nil, 5.5}, footer},
 		{areaCheck{"buttons", image.Rect(448, mockButtonTop, 590, mockButtonTop+32), nil, 8.8}, buttons},

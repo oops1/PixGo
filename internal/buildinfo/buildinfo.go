@@ -33,7 +33,7 @@ func Engine() string {
 		return ""
 	}
 	for _, dep := range info.Deps {
-		if dep.Path == "github.com/oops1/headless-gui/v3" {
+		if dep.Path == "github.com/oops1/headless-gui/v4" {
 			return dep.Version
 		}
 	}
