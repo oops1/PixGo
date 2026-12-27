@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [1.4.1] - 2026-12-27
 
 ### Changed
 - The interface is drawn by headless-gui v4.6 (was v3.42). Text is sharper again: the vertical strokes of letters stand on whole pixels as well, with even gaps and their weight kept, as Windows hints them. Line widths and the layout stay as before.
