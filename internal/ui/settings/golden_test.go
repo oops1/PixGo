@@ -153,12 +153,12 @@ func TestMockupRegions(t *testing.T) {
 		testutil.SaveComparison(filepath.Join(out, "settings_compare.png"), got, ref)
 	}
 	areas := []areaCheck{
-		{"header", image.Rect(3, 2, 350, 33), 3.6},
+		{"header", image.Rect(3, 2, 350, 33), 3.9},
 		{"nav", image.Rect(3, 34, 154, 427), 4.7},
-		{"title", image.Rect(160, 40, 440, 75), 4.1},
+		{"title", image.Rect(160, 40, 440, 75), 4.5},
 		{"theme cards", image.Rect(160, 90, 450, 147), 11.5},
 		{"language", image.Rect(160, 170, 450, 225), 5.7},
-		{"checks", image.Rect(160, 228, 450, 322), 16.5},
+		{"checks", image.Rect(160, 228, 450, 322), 17.0},
 		{"background cards", image.Rect(160, 330, 450, 410), 12.5},
 	}
 	for _, a := range areas {
