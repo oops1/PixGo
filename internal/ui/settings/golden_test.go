@@ -86,7 +86,7 @@ var navProbes = []probe{
 	{"text view", ib(40, 82, 86, 91), 2},
 	{"text formats", ib(40, 111, 82, 120), 2},
 	{"text slideshow", ib(40, 141, 91, 150), 2},
-	{"text performance", ib(40, 171, 138, 180), 3},
+	{"text performance", ib(40, 171, 138, 180), 4},
 	{"text language", ib(40, 201, 62, 208), 2},
 	{"text about", ib(40, 231, 102, 240), 2},
 }
